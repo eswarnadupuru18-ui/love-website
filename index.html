@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#f7e6cf"
+    >
+
+    <title>For You, My Baby ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         BACKGROUND MUSIC
+    ====================================================== -->
+
+    <audio id="bgMusic" loop>
+        <source
+            src="assets/audio/love-song1.mpeg"
+            type="audio/mpeg"
+        >
+    </audio>
+
+
+    <!-- =====================================================
+         1. OPENING
+    ====================================================== -->
+
+    <main
+        id="opening"
+        class="page active"
+        aria-hidden="false"
+    >
+
+        <div class="opening-content">
+
+            <button
+                id="giftBtn"
+                class="gift-button"
+                aria-label="Open the gift"
+            >
+
+                <img
+                    src="assets/image/gift.png"
+                    alt="Gift"
+                >
+
+            </button>
+
+
+            <h1>For you, my baby.</h1>
+
+            <p>♡ tap to open ♡</p>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         2. FLOWER TRANSITION
+    ====================================================== -->
+
+    <section
+        id="flowerTransition"
+        class="page transition-page"
+        aria-hidden="true"
+    >
+
+        <div class="flower-wash"></div>
+
+        <div class="flower-message">
+            <span>For you ♡</span>
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         3. INTRO
+    ====================================================== -->
+
+    <main
+        id="intro"
+        class="page scroll-page"
+        aria-hidden="true"
+    >
+
+        <div class="intro-hero">
+
+            <img
+                class="dried-roses"
+                src="assets/image/dried-roses.png"
+                alt=""
+            >
+
+
+            <div class="intro-copy">
+
+                <h2>From me to you.</h2>
+
+                <p>
+                    This is how much I love you.
+                </p>
+
+
+                <img
+                    class="couple-art"
+                    src="assets/image/couple.png"
+                    alt="Romantic couple"
+                >
+
+
+                <div class="tiny-hearts">
+                    ✦ ♡ ✦
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUOTE -->
+
+        <div class="quote-wrap">
+
+            <div class="quote-card">
+
+                <span class="corner heart-a">
+                    ♥
+                </span>
+
+                <span class="corner heart-b">
+                    ♥
+                </span>
+
+
+                <p>
+                    In your
+                    <em class="pink">smile</em>,
+                    I found my
+                    <em class="green">peace.</em>
+                </p>
+
+
+                <p>
+                    In your
+                    <em class="pink">love</em>,
+                    I found my
+                    <em class="gold">home.</em>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- LOCK -->
+
+        <div class="open-lock-area">
+
+            <button
+                id="openLock"
+                class="flower-open"
+                aria-label="Open passkey"
+            >
+
+                <img
+                    src="assets/image/lock-flower.png"
+                    alt="Heart lock"
+                >
+
+            </button>
+
+            <p>
+                ♡ tap to open ♡
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         4. PASSKEY
+    ====================================================== -->
+
+    <section
+        id="passkey"
+        class="page passkey-page"
+        aria-hidden="true"
+    >
+
+        <button
+            class="close-btn"
+            data-back="intro"
+            aria-label="Back"
+        >
+            ×
+        </button>
+
+
+        <div class="passkey-box">
+
+            <div class="lock-circle">
+
+                <img
+                    src="assets/image/lock-flower.png"
+                    alt=""
+                >
+
+            </div>
+
+
+            <h2>
+                Enter Passkey
+            </h2>
+
+
+            <div
+                id="pinDots"
+                class="pin-dots"
+                aria-label="Passkey progress"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+
+            <p
+                id="pinMessage"
+                class="pin-message"
+            ></p>
+
+
+            <div class="keypad">
+
+                <button data-number="1">1</button>
+                <button data-number="2">2</button>
+                <button data-number="3">3</button>
+
+                <button data-number="4">4</button>
+                <button data-number="5">5</button>
+                <button data-number="6">6</button>
+
+                <button data-number="7">7</button>
+                <button data-number="8">8</button>
+                <button data-number="9">9</button>
+
+                <button data-number="0">0</button>
+
+                <button
+                    id="clearPin"
+                    class="clear-key"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         5. LOADING
+    ====================================================== -->
+
+    <section
+        id="loading"
+        class="page loading-page"
+        aria-hidden="true"
+    >
+
+        <div class="loader-box">
+
+            <img
+                src="assets/image/rose-loader.png"
+                alt=""
+            >
+
+            <p>
+                LOADING
+            </p>
+
+            <span>
+                Preparing your memories ♡
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         6. MEMORIES
+    ====================================================== -->
+
+    <main
+        id="memories"
+        class="page memories-page"
+        aria-hidden="true"
+    >
+
+        <button
+            class="back-btn"
+            id="backToPin"
+        >
+            ‹ Back
+        </button>
+
+
+        <!-- INSTAGRAM -->
+
+        <button
+            class="instagram-corner"
+            id="instagramBtn"
+            aria-label="Open Instagram ending"
+        >
+
+            <span class="instagram-icon">
+                ◎
+            </span>
+
+            <span>
+                @FOR U DARLING ❤️
+            </span>
+
+        </button>
+
+
+        <!-- =================================================
+             PHOTO WALL
+        ================================================== -->
+
+        <section class="photo-wall">
+
+            <figure class="polaroid p1">
+                <img
+                    src="assets/image/jagan1.jpeg"
+                    alt="Memory 1"
+                >
+            </figure>
+
+
+            <figure class="polaroid p2">
+                <img
+                    src="assets/image/jagan2.jpeg"
+                    alt="Memory 2"
+                >
+            </figure>
+
+
+           
+
+
+            
+
+
+
+            <figure class="polaroid p6">
+                <img
+                    src="assets/image/jagan6.jpeg"
+                    alt="Memory 6"
+                >
+            </figure>
+            <figure class="polaroid p6">
+                <img
+                    src="assets/image/jagan7.jpeg"
+                    alt="Memory 6"
+                >
+            </figure>
+<figure class="polaroid p6">
+                <img
+                    src="assets/image/jagan8.jpeg"
+                    alt="Memory 6"
+                >
+            </figure>
+<figure class="polaroid p6">
+                <img
+                    src="assets/image/jagan9.jpeg"
+                    alt="Memory 6"
+                >
+            </figure>
+<figure class="polaroid p6">
+                <img
+                    src="assets/image/jagan10.jpeg"
+                    alt="Memory 6"
+                >
+            </figure>
+<figure class="polaroid p6">
+                <img
+                    src="assets/image/jagan11.jpeg"
+                    alt="Memory 6"
+                >
+            </figure>
+
+
+        </section>
+
+
+        <!-- =================================================
+             LOVE LETTER
+        ================================================== -->
+
+        <section class="letter-section">
+
+            <article class="letter-paper">
+
+                <h1>My Love, ❤️</h1>
+
+    <p>
+        I don’t know if words can ever truly explain what you mean to me, but I still want to try.
+    </p>
+
+    <p>
+        Since you came into my life, so many things have changed. You became a beautiful part of my everyday thoughts, my happiness, and even the little moments that I never used to notice. Sometimes, just seeing your name on my phone is enough to bring a smile to my face.
+    </p>
+
+    <p>
+        I want you to know that I don’t love you only for the happy moments. I love you for who you are—for your smile, your little habits, your emotions, your anger, your kindness, and even the moments when we don’t understand each other. I love the real you, not some perfect version of you.
+    </p>
+
+    <p>
+        There may be days when we argue, misunderstand each other, or feel distant. But even on those days, one thing will remain the same: I will still care about you. I never want a temporary problem to make us forget something so beautiful that we have built together.
+    </p>
+
+    <p>
+        You are not just someone I love. You are someone whose happiness genuinely matters to me. I want to be the person you can talk to when you're happy, the person you can depend on when you're struggling, and the person who stays beside you when life isn't going the way you expected.
+    </p>
+
+    <p>
+        I can't promise that I will always be perfect. I will make mistakes. Sometimes I may say the wrong thing or fail to understand you. But I can promise that my feelings for you are real, and I will always try to become a better person for myself and for us.
+    </p>
+
+    <p>
+        If someday you feel like the whole world is against you, I hope you remember that there is at least one person who will always want to see you smile.
+    </p>
+
+    <p>
+        That person is me. ❤️
+    </p>
+
+    <p>
+        Thank you for coming into my life. Thank you for every conversation, every laugh, every memory, and every little moment that became special simply because it was with you.
+    </p>
+
+    <p>
+        I don't know exactly what the future has planned for us, but if I get to choose, I would love to make many more memories with you—more laughter, more silly fights, more late-night conversations, more adventures, and more beautiful days together.
+    </p>
+
+    <p>
+        You are one of the most precious parts of my life, and I hope I can always make you feel as loved as you deserve to be.
+    </p>
+
+    <p>
+        I love you—not just today, but in every little moment that makes up our story. ❤️
+    </p>
+
+    <p>
+        <strong>Forever yours,<br>
+        Jagan ❤️</strong>
+    </p>
+
+                <p class="signature">
+                    Forever and always yours,<br>
+                    <strong>Your Love ♡</strong>
+                </p>
+
+            </article>
+
+
+            <!-- FOREVER -->
+
+            <div class="forever">
+
+                <div>
+                    ♡
+                </div>
+
+                <h2>
+                    I will always love you
+                </h2>
+
+                <p>
+                    From, your forever
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         7. INSTAGRAM ENDING
+    ====================================================== -->
+
+    <div
+        id="instagramOverlay"
+        class="instagram-overlay"
+        aria-hidden="true"
+    >
+
+        <div class="overlay-inner">
+
+            <div class="big-instagram">
+                ◎
+            </div>
+
+            <strong>
+              @FOR U DARLING ❤️
+            </strong>
+
+            <p>
+                Thank you for being my favorite person ♡
+            </p>
+
+            <button
+                id="closeInstagram"
+                class="overlay-close"
+            >
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
